@@ -1,0 +1,7 @@
+﻿{
+    "check_interval_seconds":  5,
+    "bad_default_gateway":  "10.20.22.1",
+    "startup_enabled":  false,
+    "notify_on_change":  true,
+    "log_level":  "INFO"
+}
